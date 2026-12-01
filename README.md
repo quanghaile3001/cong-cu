@@ -21,7 +21,7 @@ Claude/
 └── ...
 ```
 
-Trên MacBook, mở Terminal ở thư mục chứa các dự án rồi chạy:
+Trên MacBook: xem hướng dẫn đầy đủ trong file **HUONG-DAN-MAC.md**. Tóm tắt: mở Terminal ở thư mục chứa các dự án rồi chạy:
 
 ```
 gh repo clone quanghaile3001/cong-cu "Cong cu"
