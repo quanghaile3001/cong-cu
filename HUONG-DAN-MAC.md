@@ -23,6 +23,7 @@ Mình không phải lập trình viên, hãy làm giúp mình từng bước và
    - quanghaile3001/fado         -> "Fado"
    - quanghaile3001/tudo-edu     -> "Tudo edu"
    - quanghaile3001/tro-ly-ao    -> "Tro ly ao"
+   - quanghaile3001/generic      -> "Generic"
 4. Đảm bảo file "Cong cu/dong-bo.command" chạy được (bấm đúp được).
 5. Chạy thử dong-bo.command và báo kết quả cho mình.
 ```
@@ -77,6 +78,7 @@ gh repo clone quanghaile3001/di-dong-viet "Di Động Việt"
 gh repo clone quanghaile3001/fado "Fado"
 gh repo clone quanghaile3001/tudo-edu "Tudo edu"
 gh repo clone quanghaile3001/tro-ly-ao "Tro ly ao"
+gh repo clone quanghaile3001/generic "Generic"
 chmod +x "Cong cu/dong-bo.command"
 open .
 ```

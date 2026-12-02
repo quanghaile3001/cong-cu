@@ -14,7 +14,7 @@
   - Nếu kéo về bị xung đột thì huỷ thao tác, giữ nguyên máy và báo ⚠ để nhờ Claude xử lý.
 - Ghi chú kỹ thuật: `dong-bo.ps1` phải lưu dạng UTF-8 có BOM (PowerShell 5.1 mới đọc đúng tiếng Việt); `dong-bo.command` đã đặt quyền chạy ngay trong git.
 
-### 7 dự án đang đồng bộ
+### 8 dự án đang đồng bộ
 | Repo GitHub | Thư mục |
 |---|---|
 | cong-cu | Cong cu |
@@ -24,6 +24,7 @@
 | fado | Fado |
 | tudo-edu | Tudo edu |
 | tro-ly-ao | Tro ly ao |
+| generic | Generic |
 
 - Đã xoá thư mục trùng `D:\Documents\Claude\tro-ly-ao` (bản clone thừa của "Tro ly ao").
 - Kiểm tra lúc ~02:44 ngày 02/12: cả 7 dự án khớp với GitHub.
